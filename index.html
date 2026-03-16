@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Spark Agency</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { position: relative; }
+        section { padding: 80px 0; min-height: 80vh; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('creative agency.jpg');
+            background-size: cover;
+            background-position: center
+            color: white;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        .nav-link.active { font-weight: bold; color: #0d6efd !important; border-bottom: 2px solid #0d6efd; }
+        .team-img {
+            width: 150px; height: 150px; object-fit: cover; object-position: center;
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#main-nav" data-bs-offset="70">
+
+    <nav id="main-nav" class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Creative Spark</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Creative Spark Agency</h1>
+            <p class="lead mb-4">Igniting Ideas. Designing the Future.</p>
+            <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                <a href="#services" class="btn btn-primary btn-lg px-4">Our Services</a>
+                <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">About Creative Spark</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h4 class="text-primary">Our Story</h4>
+                    <p>Creative Spark Agency was founded with a simple goal—to help businesses grow through creativity and technology. What started as a small team has grown into a full-service digital agency.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 class="text-primary">Mission</h4>
+                    <p>To empower businesses with creative digital solutions that drive growth.</p>
+                </div>
+                <div class="col-md-3">
+                    <h4 class="text-primary">Vision</h4>
+                    <p>To be a leading creative digital agency known for transforming ideas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Services</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Web Design</h5>
+                            <p class="card-text">Modern, responsive, and user-friendly websites.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Branding</h5>
+                            <p class="card-text">Memorable logos and visual identities.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">Digital Marketing</h5>
+                            <p class="card-text">Reach the right audience through smart campaigns.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">SEO Optimization</h5>
+                            <p class="card-text">Improve your visibility on search engines.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Our Recent Work</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <img src="coprate web.jpg" class="img-fluid rounded shadow-sm" alt="E-commerce">
+                    <h5 class="mt-2">E-Commerce Website</h5>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="branding projet.jpg" class="img-fluid rounded shadow-sm" alt="Corporate">
+                    <h5 class="mt-2">Corporate Website</h5>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="mobile app.jpg" class="img-fluid rounded shadow-sm" alt="App">
+                    <h5 class="mt-2">Mobile App Design</h5>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <img src="branding projet.jpg" class="img-fluid rounded shadow-sm" alt="Branding">
+                    <h5 class="mt-2">Branding Project</h5>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team">
+        <div class="container">
+            <h2 class="text-center mb-5">Meet Our Creative Team</h2>
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="card border-0 shadow-sm p-4">
+                        <img src="nankya.jpg" class="rounded-circle mx-auto mb-3" width="120" alt="Sarah">
+                        <h5>Sarah Nankya</h5>
+                        <p>Creative Director</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="card border-0 shadow-sm p-4">
+                        <img src="diana.jpg" class="rounded-circle mx-auto mb-3" width="120" alt="Xam">
+                        <h5>Nadia Xam</h5>
+                        <p>Lead Web Developer</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="card border-0 shadow-sm p-4">
+                        <img src="nadia.jpg" class="rounded-circle mx-auto mb-3" width="120" alt="Nadi">
+                        <h5>Diana Zam</h5>
+                        <p>Marketing Specialist</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">Get In Touch</h2>
+            <div class="row">
+                <div class="col-md-5">
+                    <h5>Contact Information</h5>
+                    <p><strong>Email:</strong> info@creativespark.com</p>
+                    <p><strong>Phone:</strong> +256 700 123 456</p>
+                    <p><strong>Office:</strong> Kampala, Uganda</p>
+                </div>
+                <div class="col-md-7">
+                    <form class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" class="form-control" placeholder="Full Name">
+                        </div>
+                        <div class="col-md-6">
+                            <input type="email" class="form-control" placeholder="Email Address">
+                        </div>
+                        <div class="col-12">
+                            <input type="text" class="form-control" placeholder="Subject">
+                        </div>
+                        <div class="col-12">
+                            <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p>&copy; 2026 Creative Spark Agency. All Rights Reserved.</p>
+            <div class="mb-3">
+                <a href="#" class="text-white me-3 text-decoration-none">Facebook</a>
+                <a href="#" class="text-white me-3 text-decoration-none">Twitter</a>
+                <a href="#" class="text-white text-decoration-none">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
